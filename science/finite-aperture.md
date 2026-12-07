@@ -3,7 +3,7 @@
 Take the same two bond assignments, calibrated start, and B-site loss as in the [first-jump model](first-jump.md). Write $J=(v+w)/2$, $\delta=|v-w|>0$, and $\Gamma=\gamma/2$. In a symmetric detector aperture
 
 $$
-A_W=\{x=j-1/2:j\in\mathbb Z,\ |x|\le W\},
+A_W=\lbrace x=j-1/2:j\in\mathbb Z,\ |x|\le W\rbrace ,
 $$
 
 the receiver sees the loss site and may retain its timestamp. The receiver can detect an outside click or even keep its time, but receives no spatial label from outside the aperture. These outside reports have identical laws under the two hypotheses. The no-click atom at cutoff $T$ also has the same mass. Each prepared walker counts once.
@@ -11,7 +11,7 @@ the receiver sees the loss site and may retain its timestamp. The receiver can d
 Use $h^2(P,Q)=\int(\sqrt{dP}-\sqrt{dQ})^2$. Keep fixed positive $J,\gamma$, and measure the inequalities on $T,W,\delta$ below in fixed microscopic units. With $\delta$ small enough and $T\ge\max(T_0,W^2)$, uniformly for $1\le W\le \delta^{-1}$, define
 
 $$
-\ell=1+\log_+\!\frac{\min(T,W/\delta)}{W^2},
+\ell=1+\log_+\frac{\min(T,W/\delta)}{W^2},
 \qquad \log_+(y)=\max(0,\log y).
 $$
 
@@ -53,7 +53,7 @@ Both kernels are real. $E$ is even in $x$, and $O$ is odd. The B amplitude equal
 
 $$
 h^2_{\rm time}=4\gamma\int_0^T
-\sum_{x\in A_W}\min\{\delta^2E(x,t)^2,J^2 O(x,t)^2\}\,dt .
+\sum_{x\in A_W}\min(\delta^2E(x,t)^2,J^2 O(x,t)^2)\,dt .
 \tag{1}
 $$
 

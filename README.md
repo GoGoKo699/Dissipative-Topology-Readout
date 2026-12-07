@@ -8,7 +8,7 @@ For fixed hopping and loss scales and a cutoff $`T`$ above a constant microscopi
 
 $$
 N^\star(T,\delta)
-= \Theta\!\left(\frac{1}{\delta^2\min\{\sqrt{T},\delta^{-1}\}}\right).
+= \Theta\left(\frac{1}{\delta^2\min(\sqrt{T},\delta^{-1})}\right).
 $$
 
 One late time window and a left-or-right report attain this order. At $`T`$ of order $`\delta^{-2}`$, the required number of walkers is of order $`\delta^{-1}`$. Releasing the apparatus on each click gives a total expected occupied time of order $`\delta^{-2}`$.

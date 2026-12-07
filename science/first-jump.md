@@ -2,7 +2,7 @@
 
 ## Model and result
 
-The chain has cells $`j\in\mathbb Z`$ with sites $`A_j`$ and $`B_j`$. An intracell hopping $`v`$ couples $`A_j`$ to $`B_j`$, and an intercell hopping $`w`$ couples $`A_j`$ to $`B_{j+1}`$. Each run starts with one walker at $`A_0`$. The only loss is a jump from each $`B_j`$ to the vacuum at rate $`\gamma`$. We fix the cell orientation, $`J>0`$, and $`\gamma>0`$. A single unknown sign $`\sigma\in\{+1,-1\}`$ is shared by all runs, with the two known alternatives
+The chain has cells $`j\in\mathbb Z`$ with sites $`A_j`$ and $`B_j`$. An intracell hopping $`v`$ couples $`A_j`$ to $`B_j`$, and an intercell hopping $`w`$ couples $`A_j`$ to $`B_{j+1}`$. Each run starts with one walker at $`A_0`$. The only loss is a jump from each $`B_j`$ to the vacuum at rate $`\gamma`$. We fix the cell orientation, $`J>0`$, and $`\gamma>0`$. A single unknown sign $`\sigma\in\lbrace +1,-1\rbrace `$ is shared by all runs, with the two known alternatives
 
 $$
 v_\sigma=J+\sigma\delta/2,\qquad
@@ -83,7 +83,7 @@ $$
 p_+(j,t)-p_-(j,t)&=4\gamma\delta J\,E(x,t)O(x,t),\\
 h^2(P_{+,T},P_{-,T})
 &=4\gamma\int_0^T\sum_{x\in\mathbb Z+1/2}
-\min\{\delta^2 E(x,t)^2,J^2 O(x,t)^2\}\,dt .
+\min(\delta^2 E(x,t)^2,J^2 O(x,t)^2)\,dt .
 \end{aligned}
 $$
 
@@ -217,7 +217,7 @@ where $`K_\tau(y)=(4\pi D\tau)^{-1/2}e^{-y^2/(4D\tau)}`$. The same norm argument
 
 $$
 \frac{4\gamma}{\Gamma^2}\int_0^s e^{-2\tau/\Gamma}\int_{\mathbb R}
-\min\{K_\tau(y)^2,J^2K_\tau'(y)^2\}\,dy\,d\tau .
+\min(K_\tau(y)^2,J^2K_\tau'(y)^2)\,dy\,d\tau .
 $$
 
 Under the density proportional to $`K_\tau^2`$, $`y/\sqrt{D\tau}`$ is standard normal, and $`\int K_\tau^2=1/(2\sqrt{2\pi D\tau})`$. Substituting $`z=2\tau/\Gamma`$ yields the displayed crossover. For $`s=\infty`$ the integral without its prefactor is $`\sqrt{\pi}\,\mathbb E[\min(1,X/Z)]`$ for independent $`X,Z\sim{\rm Gamma}(1/2,1)`$. The ratio has density $`1/(\pi\sqrt r(1+r))`$ on $`r>0`$. Integrating $`r`$ on $`0<r<1`$ and $`1`$ on $`r>1`$ gives $`2/\pi`$ for the expectation.

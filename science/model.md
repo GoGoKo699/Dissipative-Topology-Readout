@@ -9,7 +9,7 @@ H(v,w)=\sum_{j\in\mathbb{Z}}
 \left(v\lvert B_j\rangle\langle A_j\rvert+w\lvert B_{j+1}\rangle\langle A_j\rvert+\mathrm{h.c.}\right).
 $$
 
-The unit-cell convention and orientation are fixed. The observer knows the mean hopping $`J=(v+w)/2`$, loss rate $`\gamma`$, and bond difference magnitude $`\delta`$. A hidden bit $`\sigma\in\{+1,-1\}`$ selects the hypotheses
+The unit-cell convention and orientation are fixed. The observer knows the mean hopping $`J=(v+w)/2`$, loss rate $`\gamma`$, and bond difference magnitude $`\delta`$. A hidden bit $`\sigma\in\lbrace +1,-1\rbrace `$ selects the hypotheses
 
 $$
 v_\sigma=J+\sigma\delta/2,
