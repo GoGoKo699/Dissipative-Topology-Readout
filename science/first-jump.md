@@ -56,10 +56,10 @@ At a repeated root the divided difference takes the value $`t e^{-\Gamma t/2}`$.
 $$
 L(t)=\frac{1}{2\pi}\int_{-\pi}^{\pi}\left(
 |\partial_t g_t+\Gamma g_t|^2+r|g_t|^2
-\right)\,dk.
+\right) dk.
 $$
 
-Indeed $`r=v_\sigma^2+w_\sigma^2+2v_\sigma w_\sigma\cos k`$ is independent of the sign. Parseval gives $`\sum_j p_\sigma(j,t)=\gamma\int r|g_t|^2\,dk/(2\pi)=-L'(t)`$. The censoring atom is $`L(T)`$ under either sign.
+Indeed $`r=v_\sigma^2+w_\sigma^2+2v_\sigma w_\sigma\cos k`$ is independent of the sign. Parseval gives $`\sum_j p_\sigma(j,t)=\gamma\int r|g_t|^2 dk/(2\pi)=-L'(t)`$. The censoring atom is $`L(T)`$ under either sign.
 
 Shift the origin to the gap-closing momentum $`k=\pi+u`$, and put $`x=j-1/2`$. Then
 
@@ -73,8 +73,8 @@ Define the real functions on $`x\in\mathbb Z+1/2`$
 
 ```math
 \begin{aligned}
-E(x,t)&=\frac{1}{2\pi}\int_{-\pi}^{\pi}e^{iux}\cos(u/2)g_t(r(u))\,du,\\
-O(x,t)&=\frac{1}{2\pi}\int_{-\pi}^{\pi}e^{iux}2i\sin(u/2)g_t(r(u))\,du.
+E(x,t)&=\frac{1}{2\pi}\int_{-\pi}^{\pi}e^{iux}\cos(u/2)g_t(r(u)) du,\\
+O(x,t)&=\frac{1}{2\pi}\int_{-\pi}^{\pi}e^{iux}2i\sin(u/2)g_t(r(u)) du.
 \end{aligned}
 ```
 
@@ -82,10 +82,10 @@ Conjugation and reflection in $`u`$ show that $`E`$ is real and even, and $`O`$ 
 
 ```math
 \begin{aligned}
-p_+(j,t)-p_-(j,t)&=4\gamma\delta J\,E(x,t)O(x,t),\\
+p_+(j,t)-p_-(j,t)&=4\gamma\delta J E(x,t)O(x,t),\\
 h^2(P_{+,T},P_{-,T})
 &=4\gamma\int_0^T\sum_{x\in\mathbb Z+1/2}
-\min(\delta^2 E(x,t)^2,J^2 O(x,t)^2)\,dt .
+\min(\delta^2 E(x,t)^2,J^2 O(x,t)^2) dt .
 \end{aligned}
 ```
 
@@ -105,7 +105,7 @@ $$
 To see this, on a fixed small neighborhood of $`u=0`$ the roots are real and separated, with $`-C r\le\lambda_+\le-c r`$ and $`\lambda_-\le-c`$. On the complement, $`r`$ is bounded away from zero and both roots have real parts bounded above by a negative constant. The integral representation
 
 $$
-g_t(r)=\int_0^t e^{\lambda_+(t-s)+\lambda_-s}\,ds
+g_t(r)=\int_0^t e^{\lambda_+(t-s)+\lambda_-s} ds
 $$
 
 covers repeated roots and gives the uniform bound $`t e^{-ct}`$ there. The comparability of $`r(u)`$ to $`\delta^2+u^2`$ near zero and compactness of the complement yield the claimed bound after reducing $`c`$.
@@ -119,7 +119,7 @@ The same bound implies
 \end{aligned}
 ```
 
-For the second estimate the Fourier symbol for $`O`$ gives an extra factor bounded by $`C u^2`$ when squared. Parseval applies to these half-integer coefficients because multiplication by $`e^{-iu/2}`$ shifts the usual integer Fourier basis unitarily. Keeping the even term inside the exact minimum, the late-time contribution is bounded by $`C\delta^2\int_1^T t^{-1/2}e^{-c\delta^2t}\,dt`$. Together with the early-time estimate, this proves the upper bound for all $`T\ge1`$, including infinity.
+For the second estimate the Fourier symbol for $`O`$ gives an extra factor bounded by $`C u^2`$ when squared. Parseval applies to these half-integer coefficients because multiplication by $`e^{-iu/2}`$ shifts the usual integer Fourier basis unitarily. Keeping the even term inside the exact minimum, the late-time contribution is bounded by $`C\delta^2\int_1^T t^{-1/2}e^{-c\delta^2t} dt`$. Together with the early-time estimate, this proves the upper bound for all $`T\ge1`$, including infinity.
 
 ## Matching detectors
 
@@ -158,7 +158,7 @@ The sum of the two hypotheses' gate masses, even when every site is observable, 
 
 $$
 C\int_{S/2}^S
-\left(\delta^2 t^{-1/2}+t^{-3/2}\right)\,dt
+\left(\delta^2 t^{-1/2}+t^{-3/2}\right) dt
 \le C S^{-1/2}.
 $$
 
@@ -170,7 +170,7 @@ The direction measurement may also aggregate the entire right and left half-line
 
 $$
 t\sum_{x>0}E(x,t)O(x,t)
-=F^2\int_0^\infty K(z)K'(z)\,dz+o(1)
+=F^2\int_0^\infty K(z)K'(z) dz+o(1)
 =-\frac{F^2K(0)^2}{2}+o(1).
 $$
 

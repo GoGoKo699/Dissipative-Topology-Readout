@@ -14,8 +14,8 @@ For each $r$, define $g(t,r)$ by $\partial_t^2g+\Gamma\partial_tg+rg=0$, $g(0,r)
 
 ```math
 \begin{aligned}
-E(x,t)&=\int_{-\pi}^{\pi}\frac{du}{2\pi}\,e^{iux}\cos(u/2)g(t,r),\\
-O(x,t)&=\int_{-\pi}^{\pi}\frac{du}{2\pi}\,e^{iux} 2i\sin(u/2)g(t,r).
+E(x,t)&=\int_{-\pi}^{\pi}\frac{du}{2\pi} e^{iux}\cos(u/2)g(t,r),\\
+O(x,t)&=\int_{-\pi}^{\pi}\frac{du}{2\pi} e^{iux} 2i\sin(u/2)g(t,r).
 \end{aligned}
 ```
 
@@ -23,16 +23,18 @@ Both kernels are real. $E$ is even in $x$, and $O$ is odd. The B amplitude equal
 
 ```math
 h^2_{\rm time}=4\gamma\int_0^T
-\sum_{x\in A_W}\min(\delta^2E(x,t)^2,J^2 O(x,t)^2)\,dt .
-\tag{1}
+\sum_{x\in A_W}\min(\delta^2E(x,t)^2,J^2 O(x,t)^2) dt .
 ```
 
-For a time bin $B$ at a single site, let $I_E=\int_B E^2dt$, $I_O=\int_B O^2dt$, and $I_C=\int_B EO\,dt$. The two probabilities have sum $2\gamma(\delta^2 I_E+J^2 I_O)$ and difference $4\gamma\delta J I_C$. Thus the bin's Hellinger contribution is comparable, up to fixed positive constants, to
+Equation (1).
+
+For a time bin $B$ at a single site, let $I_E=\int_B E^2dt$, $I_O=\int_B O^2dt$, and $I_C=\int_B EO dt$. The two probabilities have sum $2\gamma(\delta^2 I_E+J^2 I_O)$ and difference $4\gamma\delta J I_C$. Thus the bin's Hellinger contribution is comparable, up to fixed positive constants, to
 
 ```math
-\delta^2\,\frac{I_C^2}{\delta^2 I_E+J^2 I_O}.
-\tag{2}
+\delta^2 \frac{I_C^2}{\delta^2 I_E+J^2 I_O}.
 ```
+
+Equation (2).
 
 Zero-mass terms contribute zero. Formula (2) retains the sign of $EO$ until after time integration. That order matters for the site-only lower bound.
 
@@ -46,8 +48,9 @@ E(x,t)&=\Gamma^{-1}e^{-\delta^2t/\Gamma}K_t(x)+O(t^{-3/2}),\\
 O(x,t)&=\Gamma^{-1}e^{-\delta^2t/\Gamma}\partial_x K_t(x)
        +O(|x|t^{-5/2})
 \end{aligned}
-\tag{3}
 ```
+
+Equation (3).
 
 hold uniformly for $|x|/\sqrt{t}$ bounded. The absolute-error factor $|x|$ in the second line gives relative accuracy even at a fixed site close to the aperture center. In addition, for each nonnegative integer $N$, some constants $C_N,c>0$ give, when $t\ge1$,
 
@@ -57,8 +60,9 @@ hold uniformly for $|x|/\sqrt{t}$ bounded. The absolute-error factor $|x|$ in th
 |O(x,t)|&\le C_Nt^{-1}(1+|x|/\sqrt t)^{-N}e^{-c\delta^2t},\\
 |O(x,t)|&\le C_0|x|t^{-3/2}e^{-c\delta^2t}.
 \end{aligned}
-\tag{4}
 ```
+
+Equation (4).
 
 On $0\le t\le1$, both kernels are bounded by $C_N(1+|x|)^{-N}$.
 

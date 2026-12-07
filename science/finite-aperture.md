@@ -27,7 +27,7 @@ For a fixed nonempty aperture of $m$ sites and $L_\delta=\min(T,\delta^{-1})\to\
 
 $$
 h^2_{\rm time}
-\sim \frac{2m}{\pi J^2}\,\delta^2\log L_\delta .
+\sim \frac{2m}{\pi J^2} \delta^2\log L_\delta .
 $$
 
 Pooling the times of the same clicks gives $h^2_{\rm site}=\Theta(\delta^2)$. By the product-record testing bounds, the timestamp gain is a matching logarithmic reduction in the required preparation count at fixed error. The timestamp law follows from a range of late times extending to order $W/\delta$, which is shorter than the full-line time scale of order $\delta^{-2}$ when $\delta W$ is small.
@@ -50,7 +50,7 @@ For the second estimate, use the spatial decay up to $x^2$, integrate $t^{-1}e^{
 For bounded $W$, it suffices that the overlap at $x=1/2$ stays away from zero. At $\delta=0$ and $T=\infty$ this site has a strictly negative overlap. Its even Fourier weight in the time integral is $\cos^2(u/2)$, and its odd weight is $-2\sin^2(u/2)$. For positive $r,r'$, integration of the two differential equations gives
 
 $$
-\int_0^\infty g(t,r)g(t,r')\,dt
+\int_0^\infty g(t,r)g(t,r') dt
 =\frac{2\Gamma}{(r-r')^2+2\Gamma^2(r+r')}>0 .
 $$
 
@@ -81,8 +81,8 @@ For comparison, for the same fixed aperture when $T\to\infty$ and $\delta\to0$, 
 $$
 \frac{h^2_{\rm site}}{\delta^2}\ \longrightarrow\
 4\gamma\sum_{x\in A_W}
-\frac{\bigl(\int_0^\infty E_0(x,t)O_0(x,t)\,dt\bigr)^2}
-{\int_0^\infty O_0(x,t)^2\,dt},
+\frac{\bigl(\int_0^\infty E_0(x,t)O_0(x,t) dt\bigr)^2}
+{\int_0^\infty O_0(x,t)^2 dt},
 $$
 
 where the subscript $0$ denotes the $\delta=0$ kernels. The integrals follow by the uniform temporal bounds, while $\delta^2 I_E$ tends to zero. The adjacent sites supply a strictly positive numerator as proved above, so the limit is positive.
