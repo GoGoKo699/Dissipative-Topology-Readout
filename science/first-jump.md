@@ -20,11 +20,13 @@ $$
 there are positive constants, depending on $`J`$ and $`\gamma`$, for which
 
 $$
-h^2(P_{+,T},P_{-,T})\asymp
-\begin{cases}
-\delta^2 T^3,&0<T\le 1,\\
-\delta^2\min(\sqrt T,\delta^{-1}),&1\le T\le\infty.
-\end{cases}
+h^2(P_{+,T},P_{-,T})\asymp\delta^2 T^3
+\qquad (0\lt T\le 1),
+$$
+
+$$
+h^2(P_{+,T},P_{-,T})\asymp\delta^2\min(\sqrt T,\delta^{-1})
+\qquad (1\le T\le\infty).
 $$
 
 Time is expressed in fixed microscopic units throughout. Changing the fixed crossover time $`1`$ only changes the comparison constants. Each result holds uniformly for sufficiently small $`\delta`$ and for all cutoffs in the stated regime.
@@ -69,23 +71,23 @@ $$
 
 Define the real functions on $`x\in\mathbb Z+1/2`$
 
-$$
+```math
 \begin{aligned}
 E(x,t)&=\frac{1}{2\pi}\int_{-\pi}^{\pi}e^{iux}\cos(u/2)g_t(r(u))\,du,\\
 O(x,t)&=\frac{1}{2\pi}\int_{-\pi}^{\pi}e^{iux}2i\sin(u/2)g_t(r(u))\,du.
 \end{aligned}
-$$
+```
 
 Conjugation and reflection in $`u`$ show that $`E`$ is real and even, and $`O`$ is real and odd. Thus $`b_{\sigma,j}=-i(-1)^j(\sigma\delta E(x,t)+JO(x,t))`$ and $`p_+(j,t)=p_-(1-j,t)`$. In particular,
 
-$$
+```math
 \begin{aligned}
 p_+(j,t)-p_-(j,t)&=4\gamma\delta J\,E(x,t)O(x,t),\\
 h^2(P_{+,T},P_{-,T})
 &=4\gamma\int_0^T\sum_{x\in\mathbb Z+1/2}
 \min(\delta^2 E(x,t)^2,J^2 O(x,t)^2)\,dt .
 \end{aligned}
-$$
+```
 
 The last identity uses $`(|a+b|-|a-b|)^2=4\min(a^2,b^2)`$ for real $`a,b`$. It applies to the full censored law because the censoring atom makes a zero contribution.
 
@@ -110,12 +112,12 @@ covers repeated roots and gives the uniform bound $`t e^{-ct}`$ there. The compa
 
 The same bound implies
 
-$$
+```math
 \begin{aligned}
 \sum_x E(x,t)^2&\le C t^{-1/2}e^{-c\delta^2t},\\
 \sum_x O(x,t)^2&\le C t^{-3/2}e^{-c\delta^2t}\qquad(t\ge1).
 \end{aligned}
-$$
+```
 
 For the second estimate the Fourier symbol for $`O`$ gives an extra factor bounded by $`C u^2`$ when squared. Parseval applies to these half-integer coefficients because multiplication by $`e^{-iu/2}`$ shifts the usual integer Fourier basis unitarily. Keeping the even term inside the exact minimum, the late-time contribution is bounded by $`C\delta^2\int_1^T t^{-1/2}e^{-c\delta^2t}\,dt`$. Together with the early-time estimate, this proves the upper bound for all $`T\ge1`$, including infinity.
 
@@ -135,12 +137,12 @@ $$
 
 Put $`D=J^2/\Gamma`$ and $`K(z)=(4\pi D)^{-1/2}\exp(-z^2/(4D))`$. For $`t`$ large and $`\nu=\delta\sqrt t`$ bounded, the following local limits hold uniformly in $`x`$ and $`\nu`$:
 
-$$
+```math
 \begin{aligned}
 t^{1/2}E(x,t)&=\Gamma^{-1}e^{-\nu^2/\Gamma}K(x/\sqrt t)+o(1),\\
 t O(x,t)&=\Gamma^{-1}e^{-\nu^2/\Gamma}K'(x/\sqrt t)+o(1).
 \end{aligned}
-$$
+```
 
 For the proof substitute $`u=y/\sqrt t`$ in each integral. On bounded $`y`$ and $`\nu`$, $`t r(y/\sqrt t)=\nu^2+J^2 y^2+o(1)`$ and $`\lambda_+(r)=-r/\Gamma+O(r^2)`$. The fast-root contribution decays on this region, and $`\lambda_+-\lambda_-\to\Gamma`$. Extend the scaled integrands by zero outside their integration domains. The bound on $`g_t`$ gives an integrable majorant $`Ce^{-c y^2}`$ for the scaled even integral and $`C|y|e^{-c y^2}`$ for the scaled odd integral. Uniform convergence on compact $`y`$ plus these tails gives convergence in $`L^1`$ of the scaled symbols, hence uniform convergence of the Fourier integrals in their spatial argument. Convergence of the same symbols in $`L^2`$ and Parseval also gives, with $`F=\Gamma^{-1}e^{-\nu^2/\Gamma}`$,
 
@@ -150,7 +152,7 @@ t^{1/2}\sum_xE^2=F^2\int_\mathbb R K^2+o(1),
 t^{3/2}\sum_xO^2=F^2\int_\mathbb R (K')^2+o(1).
 $$
 
-Fix a sufficiently large constant $`S_0`$. At $`T`$ large use $`S=\min(T,c_0\delta^{-2})`$, with $`c_0>0`$ fixed, and gate on $`S/2\le t\le S`$. Choose fixed $`0<a<b`$ and keep the two mirrored slabs $`a\sqrt S\le |x|\le b\sqrt S`$. For $`S\ge S_0`$ and every $`t`$ in the gate, the scaled positive slab lies in the compact interval $`[a,\sqrt 2 b]`$. Both $`K`$ and $`-K'`$ are strictly positive there. The product $`EO`$ has constant negative sign in that slab, and each magnitude is at least $`c t^{-3/2}`$. Since the number of sites is of order $`\sqrt S`$, the right-hand mass difference accumulated over the gate has magnitude at least $`c\delta`$.
+Fix a sufficiently large constant $`S_0`$. At $`T`$ large use $`S=\min(T,c_0\delta^{-2})`$, with $`c_0>0`$ fixed, and gate on $`S/2\le t\le S`$. Choose fixed $`0\lt a\lt b`$ and keep the two mirrored slabs $`a\sqrt S\le |x|\le b\sqrt S`$. For $`S\ge S_0`$ and every $`t`$ in the gate, the scaled positive slab lies in the compact interval $`[a,\sqrt 2 b]`$. Both $`K`$ and $`-K'`$ are strictly positive there. The product $`EO`$ has constant negative sign in that slab, and each magnitude is at least $`c t^{-3/2}`$. Since the number of sites is of order $`\sqrt S`$, the right-hand mass difference accumulated over the gate has magnitude at least $`c\delta`$.
 
 The sum of the two hypotheses' gate masses, even when every site is observable, is at most
 
@@ -190,86 +192,4 @@ $$
 
 The upper bound follows by bounding the smaller of two densities by their geometric mean. The lower bound follows from the total-variation upper bound $`\sqrt{1-\rho^{2n}}`$, obtained by applying Cauchy–Schwarz to the product of the difference and the sum of the square roots of the two densities. These bounds give the fixed-error preparation count, with constants that may depend on the error target. The matching trit reaches the same order as the full record, while the time-only record retains error one half for every $`n`$.
 
-## Exact crossover for the full record
-
-For $`s>0`$, set $`T=s/\delta^2`$. The exact limit is
-
-$$
-\lim_{\delta\downarrow0}\frac{h^2(P_{+,T},P_{-,T})}{\delta}
-=
-\frac{2}{J\sqrt\pi}
-\int_0^{4s/\gamma}
-z^{-1/2}e^{-z}\,\mathbb E[\min(1,X/z)]\,dz,
-\qquad X\sim{\rm Gamma}(1/2,1)
-$$
-
-with the second Gamma parameter the rate. The same formula at $`s=\infty`$ gives $`4/(\pi J)`$.
-
-For the derivation use $`t=\tau/\delta^2`$ and $`y=\delta x`$. For fixed $`\tau>0`$, the local limits give
-
-$$
-\delta^{-1}E\longrightarrow \Gamma^{-1}e^{-\tau/\Gamma}K_\tau(y),
-\qquad
-\delta^{-2}O\longrightarrow \Gamma^{-1}e^{-\tau/\Gamma}K_\tau'(y),
-$$
-
-where $`K_\tau(y)=(4\pi D\tau)^{-1/2}e^{-y^2/(4D\tau)}`$. The same norm argument used for the half-line product controls the spatial tails in the Riemann sums for the minimum, bounding the minimum by its even term. For the rescaled time integral, that even bound and the short-time bound give the uniform majorant $`C\tau^{-1/2}\exp(-c\tau)`$. To include $`\tau<\delta^2`$, use $`\sum_x E^2\le C`$ for $`t<1`$ and $`\delta^{-1}\le\tau^{-1/2}`$. Dominated convergence therefore gives
-
-$$
-\frac{4\gamma}{\Gamma^2}\int_0^s e^{-2\tau/\Gamma}\int_{\mathbb R}
-\min(K_\tau(y)^2,J^2K_\tau'(y)^2)\,dy\,d\tau .
-$$
-
-Under the density proportional to $`K_\tau^2`$, $`y/\sqrt{D\tau}`$ is standard normal, and $`\int K_\tau^2=1/(2\sqrt{2\pi D\tau})`$. Substituting $`z=2\tau/\Gamma`$ yields the displayed crossover. For $`s=\infty`$ the integral without its prefactor is $`\sqrt{\pi}\,\mathbb E[\min(1,X/Z)]`$ for independent $`X,Z\sim{\rm Gamma}(1/2,1)`$. The ratio has density $`1/(\pi\sqrt r(1+r))`$ on $`r>0`$. Integrating $`r`$ on $`0<r<1`$ and $`1`$ on $`r>1`$ gives $`2/\pi`$ for the expectation.
-
-## Occupied time and adaptive cutoffs
-
-Immediate reuse of the apparatus after detection charges $`\min(t_{\rm jump},T)`$ for each preparation. Its expectation is $`D_T=\int_0^T L(t)\,dt`$. For $`t\ge1`$ the same root bounds as above give
-
-$$
-c t^{-1/2}e^{-C\delta^2 t}\le L(t)\le
-C t^{-1/2}e^{-c\delta^2t}.
-$$
-
-For the lower bound take momenta in a small neighborhood of zero in the shifted coordinate, so the roots are real and separated. Then
-
-$$
-a(k,t)=
-\frac{-\lambda_-e^{\lambda_+ t}+\lambda_+e^{\lambda_- t}}{\lambda_+-\lambda_-}
-\ge e^{\lambda_+t}.
-$$
-
-Integrating over $`|u|\le c_1/\sqrt t`$, with $`c_1`$ fixed sufficiently small, gives the lower bound. The upper bound uses $`\partial_t g_t=\lambda_+ g_t+e^{\lambda_- t}`$ and the same estimates for the modes away from zero. At small $`t`$, $`e^{-\gamma t}\le L(t)\le1`$ follows by integrating $`-\gamma L(t)\le L'(t)\le0`$. Consequently
-
-$$
-D_T\asymp
-\begin{cases}
-T,&0<T\le1,\\
-\min(\sqrt T,\delta^{-1}),&1\le T\le\infty.
-\end{cases}
-$$
-
-The full lifetime also recovers the known SSH dwell-time identity. For each momentum mode let $`a=g_t'+\Gamma g_t`$ and $`g=g_t`$. Both are real, $`\dot a=-rg`$, and $`\dot g=a-\Gamma g`$. At $`\delta>0`$ the survival of every mode tends to zero. Integration of its norm derivative gives $`\int_0^\infty r g^2\,dt=1/\gamma`$, and integration of the derivatives of $`a^2`$ and $`a g`$ gives $`\int_0^\infty a g\,dt=1/(2r)`$ and $`\int_0^\infty a^2\,dt=1/\gamma+\Gamma/(2r)`$. The Brillouin-zone average of $`1/|v+w e^{-ik}|^2`$ is $`1/|v^2-w^2|`$, for example by expanding the geometric series in the smaller-to-larger hopping ratio. The resulting lifetime is
-
-$$
-D_\infty=\frac{2}{\gamma}+\frac{\gamma}{8J\delta}.
-$$
-
-The finite-cutoff crossover follows by the same rescaling as the Hellinger crossover. At $`t=\tau/\delta^2`$, the slower-root component of $`a`$ tends to $`\exp[-\tau(1+J^2y^2)/\Gamma]`$ at $`u=\delta y`$, while the rescaled probability from the $`B`$ amplitude vanishes. Gaussian integration gives
-
-$$
-\delta^{-1} L(\tau/\delta^2)\ \longrightarrow\
-\frac{\sqrt{\Gamma}\,e^{-2\tau/\Gamma}}{2J\sqrt{2\pi\tau}} .
-$$
-
-The survival upper bound supplies the integrable majorant away from $`t<1`$, and $`L(t)\le1`$ controls that short-time interval. Thus $`\delta D_{s/\delta^2}\to (\gamma/(8J))\operatorname{erf}(\sqrt{4s/\gamma})`$. The limit at infinite $`s`$ agrees with the divergent term in the exact lifetime. [Rakovszky, Asbóth and Alberti, Eq. (20)](https://doi.org/10.1103/PhysRevB.95.201407)
-
-At any fixed $`T\ge1`$, the preparation-count bound thus corresponds to total expected occupied time of order $`\delta^{-2}`$, with one apparatus and immediate reuse. A larger time cap trades fewer preparations for more time per preparation. If every run instead reserves the full cutoff regardless of the click, the charged time per run is $`T`$.
-
-The occupied-time lower bound also holds for an adaptive sequence of fresh preparations in this measurement model. Given a transcript so far, choose the next cutoff from the available classical record and independent random bits. Apply a fixed outcome if the policy has already stopped. The one-run result gives $`h^2(P_{+,T},P_{-,T})\le C\delta^2 D_T`$ for every $`T`$. If $`P,Q`$ are the two laws of the transcript so far and $`P_y,Q_y`$ the conditional laws of a new symbol given transcript $`y`$, the difference in squared Hellinger distance after appending that symbol is exactly
-
-$$
-\int \sqrt{dP(y)dQ(y)}\,h^2(P_y,Q_y).
-$$
-
-The geometric mean of the prefix densities is bounded by their arithmetic mean. Iteration therefore bounds the total squared Hellinger distance by $`C\delta^2`$ times the expected total occupied time averaged over the two signs. This argument includes a random finite stopping count by truncating after $`n`$ runs and letting $`n`$ increase. The two error probabilities change only on transcripts where the policy has yet to stop, and these probabilities vanish for almost-sure termination. A fixed error below one half requires squared Hellinger distance bounded away from zero by the total-variation inequality, hence expected occupied time at least $`c\delta^{-2}`$. The same telescoping argument yields the preparation-count lower bound with adaptive cutoffs bounded above by $`T`$, by using the uniform bound on the one-run squared Hellinger distance at $`T`$ in place of the time cost. These statements charge serial occupied time and apply to the prescribed fresh-input jump interface.
+Continue to the [critical crossover and occupied-time law](critical-time.md).

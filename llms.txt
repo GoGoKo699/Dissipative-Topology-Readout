@@ -7,8 +7,9 @@ Start with README.md for the question, principal shot law and reproduction comma
 ## Scientific routes
 
 - `science/model.md` defines the calibrated swapped-bond hypotheses, the detector, the Hellinger convention and charged resources.
-- `science/first-jump.md` proves equality of timing marginals, the time-dependent full-record bounds, the matching three-outcome detector, the critical crossover and occupied-time bounds.
-- `science/finite-aperture.md` analyzes symmetric finite apertures, distinguishability with and without timestamps, and recovery with coarse time bins.
+- `science/first-jump.md` proves equality of timing marginals, the time-dependent full-record bounds, and the matching three-outcome detector.
+- `science/critical-time.md` proves the critical crossover and the occupied-time bounds.
+- `science/finite-aperture.md` analyzes symmetric finite apertures, distinguishability with and without timestamps, and recovery with coarse time bins. The uniform estimates appear in `science/aperture-kernels.md`.
 - `references/RELATED_WORK.md` explains what the quantized-displacement literature establishes and how this statistical task compares.
 - `references/references.bib` gives bibliography entries.
 

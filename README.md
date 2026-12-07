@@ -27,7 +27,8 @@ The test uses a fixed localized input and a detector on the lossy sublattice. It
 | Topic | Source |
 | --- | --- |
 | Chain, hypotheses, detector and resource accounting | [Model](science/model.md) |
-| Matched shot bounds, three-outcome test and exact crossover | [First-jump readout](science/first-jump.md) |
+| Matched shot bounds and three-outcome test | [First-jump readout](science/first-jump.md) |
+| Exact crossover and the resource cost of waiting | [Critical crossover and occupied time](science/critical-time.md) |
 | Limited detector coverage and coarse timing | [Finite detector aperture](science/finite-aperture.md) |
 | Winding readout, experimental context and closest comparisons | [Related work](references/RELATED_WORK.md) |
 

@@ -31,7 +31,7 @@ H_{\mathrm{eff},\sigma}
 =H(v_\sigma,w_\sigma)-i\frac{\gamma}{2}\sum_j \lvert B_j\rangle\langle B_j\rvert.
 $$
 
-The full record at deadline $`T`$ is $`(j,t)`$ with density $`\gamma\lvert\langle B_j\mid\psi_\sigma(t)\rangle\rvert^2`$ for $`0<t\leq T`$, or a no-click symbol with probability $`\|\psi_\sigma(T)\|^2`$. Taking the time derivative of the survival norm shows that these probabilities sum to one. In the finite-aperture model, a click outside a symmetric window is identified as outside, with its time optionally retained. The censoring symbol is retained. The detector can always produce a coarser report by grouping outcomes.
+The full record at deadline $`T`$ is $`(j,t)`$ with density $`\gamma\lvert\langle B_j\mid\psi_\sigma(t)\rangle\rvert^2`$ for $`0\lt t\leq T`$, or a no-click symbol with probability $`\|\psi_\sigma(T)\|^2`$. Taking the time derivative of the survival norm shows that these probabilities sum to one. In the finite-aperture model, a click outside a symmetric window is identified as outside, with its time optionally retained. The censoring symbol is retained. The detector can always produce a coarser report by grouping outcomes.
 
 The experimental interface supplies the above classical reports. It starts each walk from $`A_0`$ and allows no interventions during the walk. An unobserved no-click state is discarded at the deadline. All copies, late shots and censored trials are charged. A resolved site label is anchored to the calibrated unit cell, so swapping the bond strengths exchanges physical positions about the midpoint of $`B_0`$ and $`B_1`$.
 

@@ -292,7 +292,7 @@ when $`p+q>0`$. Bound the denominator between $`p+q`$ and $`2(p+q)`$.
 
 **Conceptual connection.** With $`J,\gamma`$ fixed, saturation occurs for $`T`$ on the order of $`\delta^{-2}`$. This marks the scale on which the gap damps the slowly decaying near-dark modes.
 
-**Canonical sources.** [First-jump analysis](../science/first-jump.md).
+**Canonical sources.** [Critical crossover and occupied time](../science/critical-time.md).
 
 ### M24 Shot cost at fixed confidence
 
@@ -316,7 +316,7 @@ when $`p+q>0`$. Bound the denominator between $`p+q`$ and $`2(p+q)`$.
 
 **Conceptual connection.** Near-dark modes supply the informative late losses and occupy the device while they persist. The accounting depends on the convention that a click frees the device for reuse. For adaptive deadlines, compare the increase in transcript Hellinger distance with the next trial’s expected duration.
 
-**Canonical sources.** [First-jump analysis](../science/first-jump.md) and [related work](../references/RELATED_WORK.md).
+**Canonical sources.** [Critical crossover and occupied time](../science/critical-time.md) and [related work](../references/RELATED_WORK.md).
 
 ### M26 A detector with finite aperture
 

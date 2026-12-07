@@ -17,13 +17,13 @@ The source uses $`|m,A\rangle,|m,B\rangle`$ for the two single-particle states i
 
 Write the real-space amplitudes as Fourier integrals with the inverse factor $`e^{ikj}`$. In the $`(A,B)`$ basis, the closed Bloch Hamiltonian is
 
-$$
+```math
 H(k)=\begin{pmatrix}
 0&\overline{q(k)}\\
 q(k)&0
 \end{pmatrix},
 \qquad q(k)=v+w e^{-ik}.
-$$
+```
 
 With this orientation, the off-diagonal element quoted in the source is transposed relative to the matching expression here. Reflecting the cell axis conjugates the Bloch loop. Its enclosure of the origin and the bulk gap are unchanged.
 
@@ -37,7 +37,7 @@ $$
 (v,w)=(J+\delta/2,J-\delta/2)
 \quad\text{or}\quad
 (v,w)=(J-\delta/2,J+\delta/2),
-\qquad 0<\delta\ll J.
+\qquad 0\lt \delta\ll J.
 $$
 
 Both choices give $`|q(k)|^2=v^2+w^2+2vw\cos k`$ and have closed-chain half-gap $`\delta`$. The band energies alone leave the two alternatives indistinguishable. [Model](../science/model.md)
