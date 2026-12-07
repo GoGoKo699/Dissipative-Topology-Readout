@@ -1,0 +1,24 @@
+# Dissipative Topology Readout
+
+> Fixed-confidence readout of the bulk winding transition from censored first-jump records of one walker in a lossy SSH chain.
+
+Start with README.md for the question, principal shot law and reproduction command. The science/README.md route connects the model, proofs and detector restrictions.
+
+## Scientific routes
+
+- `science/model.md` defines the calibrated swapped-bond hypotheses, the detector, the Hellinger convention and charged resources.
+- `science/first-jump.md` proves equality of timing marginals, the time-dependent full-record bounds, and the matching three-outcome detector.
+- `science/critical-time.md` proves the critical crossover and the occupied-time bounds.
+- `science/finite-aperture.md` analyzes symmetric finite apertures, distinguishability with and without timestamps, and recovery with coarse time bins. The uniform estimates appear in `science/aperture-kernels.md`.
+- `references/RELATED_WORK.md` explains what the quantized-displacement literature establishes and how this statistical task compares.
+- `references/references.bib` gives bibliography entries.
+
+## Study and reproduce
+
+- `learning/README.md` starts the source-to-project route.
+- `learning/MILESTONES.md` organizes 30 checkpoints for studying the background and main results.
+- `verification/README.md` documents the numerical checks and their interpretation. Run `python verification/run_all.py` after installing `verification/requirements.txt`.
+
+## Scope to preserve
+
+The walker starts at one known A site in an infinite SSH line. The comparison is between calibrated bond swaps with known mean hopping, difference magnitude and loss rate. Time measurements and the censor symbol have equal marginal laws. Direction information arises from the interference of two spatial amplitude components. The shot cost and total occupied time use separate resource units. The finite-aperture results require the aperture and timing conditions stated in their proof.
