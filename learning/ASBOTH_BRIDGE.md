@@ -4,10 +4,10 @@ The educational anchor is János K. Asbóth, László Oroszlány and András Pá
 
 | Chapter 1 reading | Role in this project |
 | --- | --- |
-| `1.1, SSH Hamiltonian | Read a single-particle lattice as two sites per cell joined by alternating couplings. |
-| `1.2, bulk Hamiltonian | Transform translations to momentum phases. Use the off-diagonal Bloch matrix and its bands. |
-| `1.4, chiral symmetry | Interpret the planar Bloch loop and compute its winding. |
-| Start of `1.5, adiabatic equivalence | Interpret the gap closing that separates the two dimerizations in a fixed cell convention. |
+| [1.1 The SSH Hamiltonian](https://arxiv.org/pdf/1509.02295v1#page=9) | Read a single-particle lattice as two sites per cell joined by alternating couplings. |
+| [1.2 Bulk Hamiltonian](https://arxiv.org/pdf/1509.02295v1#page=11) | Transform translations to momentum phases. Use the off-diagonal Bloch matrix and its bands. |
+| [1.4 Chiral symmetry](https://arxiv.org/pdf/1509.02295v1#page=17) | Interpret the planar Bloch loop and compute its winding. |
+| [1.5 Number of edge states as a topological invariant](https://arxiv.org/pdf/1509.02295v1#page=22) | Interpret the gap closing that separates the two dimerizations in a fixed cell convention. |
 
 The [milestone map](MILESTONES.md) follows these foundations with the open-system and statistical arguments.
 
