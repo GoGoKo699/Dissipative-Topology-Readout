@@ -40,7 +40,7 @@ Zero-mass terms contribute zero. Formula (2) retains the sign of $EO$ until afte
 
 ## Bounds on the Fourier integrals
 
-Write $D=J^2/\Gamma$ and $K_t(x)=(4\pi Dt)^{-1/2}e^{-x^2/(4Dt)}$. For $t\ge1$ and $\delta^2t$ bounded, the estimates
+Write $D=J^2/\Gamma$ and $K_t(x)=(4\pi Dt)^{-1/2}e^{-x^2/(4Dt)}$. For $t\ge1$ and $\delta^2t$ bounded, the local estimates are
 
 ```math
 \begin{aligned}
@@ -50,9 +50,7 @@ O(x,t)&=\Gamma^{-1}e^{-\delta^2t/\Gamma}\partial_x K_t(x)
 \end{aligned}
 ```
 
-Equation (3).
-
-hold uniformly for $|x|/\sqrt{t}$ bounded. The absolute-error factor $|x|$ in the second line gives relative accuracy even at a fixed site close to the aperture center. In addition, for each nonnegative integer $N$, some constants $C_N,c>0$ give, when $t\ge1$,
+The estimates in (3) hold uniformly for $|x|/\sqrt{t}$ bounded. The absolute-error factor $|x|$ in the second line gives relative accuracy even at a fixed site close to the aperture center. In addition, for each nonnegative integer $N$, some constants $C_N,c>0$ give, when $t\ge1$,
 
 ```math
 \begin{aligned}

@@ -7,8 +7,7 @@ This analysis uses the [first-jump record and its local limits](first-jump.md). 
 For $`s>0`$, set $`T=s/\delta^2`$. The exact limit is
 
 $$
-\lim_{\delta\downarrow0}\frac{h^2(P_{+,T},P_{-,T})}{\delta}
-=
+\lim_{\delta\downarrow0}\frac{h^2(P_{+,T},P_{-,T})}{\delta}=
 \frac{2}{J\sqrt\pi}
 \int_0^{4s/\gamma}
 z^{-1/2}e^{-z} \mathbb E[\min(1,X/z)] dz,
@@ -25,7 +24,7 @@ $$
 \delta^{-2}O\longrightarrow \Gamma^{-1}e^{-\tau/\Gamma}K_\tau'(y),
 $$
 
-where $`K_\tau(y)=(4\pi D\tau)^{-1/2}e^{-y^2/(4D\tau)}`$. The same norm argument used for the half-line product controls the spatial tails in the Riemann sums for the minimum, bounding the minimum by its even term. For the rescaled time integral, that even bound and the short-time bound give the uniform majorant $`C\tau^{-1/2}\exp(-c\tau)`$. To include $`\tau\lt \delta^2`$, use $`\sum_x E^2\le C`$ for $`t\lt 1`$ and $`\delta^{-1}\le\tau^{-1/2}`$. Dominated convergence therefore gives
+where $`D=J^2/\Gamma`$ and $`K_\tau(y)=(4\pi D\tau)^{-1/2}e^{-y^2/(4D\tau)}`$. The same norm argument used for the half-line product controls the spatial tails in the Riemann sums for the minimum, bounding the minimum by its even term. For the rescaled time integral, that even bound and the short-time bound give the uniform majorant $`C\tau^{-1/2}\exp(-c\tau)`$. To include $`\tau\lt \delta^2`$, use $`\sum_x E^2\le C`$ for $`t\lt 1`$ and $`\delta^{-1}\le\tau^{-1/2}`$. Dominated convergence therefore gives
 
 $$
 \frac{4\gamma}{\Gamma^2}\int_0^s e^{-2\tau/\Gamma}\int_{\mathbb R}
